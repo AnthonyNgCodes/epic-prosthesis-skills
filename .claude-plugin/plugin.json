@@ -1,0 +1,9 @@
+{
+  "name": "epic-prosthesis-skills",
+  "description": "Agentic skills for embedded systems and robotics development in the EPIC Lab Prosthesis Team.",
+  "version": "1.0.0",
+  "author": {
+    "name": "EPIC Lab Prosthesis Team"
+  },
+  "repository": "https://github.com/AnthonyNgCodes/epic-prosthesis-skills"
+}
