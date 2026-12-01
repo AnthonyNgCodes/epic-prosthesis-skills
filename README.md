@@ -1,6 +1,6 @@
 # epic-prosthesis-skills
 
-Agentic skills used for embedded systems & robotics development in the **EPIC Lab Prosthesis Team** — designed for microcontroller (ESP32, STM32, Arduino, etc.) and single-board computer (Raspberry Pi, Jetson, etc.) code in **C/C++** and **Python**, especially safety-critical human-in-the-loop and actuated systems.
+Custom agentic skills used for embedded systems & robotics development in the **EPIC Lab Prosthesis Team** — designed for microcontroller (ESP32, STM32, Arduino, etc.) and single-board computer (Raspberry Pi, Jetson, etc.) code in **C/C++** and **Python**, especially safety-critical human-in-the-loop and actuated systems.
 
 ## Included Skills
 
