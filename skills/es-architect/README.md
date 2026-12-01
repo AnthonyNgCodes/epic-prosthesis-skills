@@ -53,6 +53,10 @@ git clone https://github.com/AnthonyNgCodes/epic-prosthesis-skills.git ~/.gemini
 
 Copy this `es-architect/` folder into your tool's skills directory (e.g., `.agents/skills/es-architect/`, `.claude/skills/es-architect/`, `.codex/skills/es-architect/`, or `.cursor/skills/es-architect/`).
 
+## Credits
+
+Heavily inspired by [CodeWithClinton/architect_skill](https://github.com/CodeWithClinton/architect_skill).
+
 ---
 
 *Skill definition: [`SKILL.md`](SKILL.md)*
